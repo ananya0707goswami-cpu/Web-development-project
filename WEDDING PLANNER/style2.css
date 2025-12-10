@@ -1,0 +1,89 @@
+body {
+            /* Set background color for the entire page */
+            background-color: #f7e4ea;
+            /* Use a simple font */
+            font-family: Arial, sans-serif;
+            margin: 0; /* Remove default body margin */
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* Center content horizontally */
+        }
+
+        .error {
+            color: red;
+            font-size: 14px;
+        }
+
+        /* Style for the navigation bar */
+        nav {
+            width: 100%;
+            background-color: #e6c8d4; /* A slightly darker shade for contrast */
+            padding: 10px 0;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        nav a {
+            color: #333;
+            text-decoration: none;
+            padding: 10px 15px;
+            margin: 0 5px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            background-color: #f0d9e2;
+            border-radius: 5px;
+        }
+
+        /* Style for the form container to center it */
+        #myForm {
+            background-color: #fff; /* White background for the form itself */
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 400px; /* Limit the form width */
+            margin-top: 20px; /* Space from the header/nav */
+        }
+
+        /* Style for form elements */
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="number"] {
+            width: calc(100% - 20px); /* Account for padding */
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #e6c8d4; /* Use the theme color for the button */
+            color: #333;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #f0d9e2;
+        }
+
+        h1 {
+            color: #333; /* Darker color for heading */
+            margin-top: 20px;
+        }
